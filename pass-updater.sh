@@ -53,9 +53,9 @@ if [[ "$expected_checksum" != "$actual_checksum" ]]; then
 fi
 
 # Stop Proton Pass if it's running
-if pidof proton-pass > /dev/null; then
-    pkill -9 -f proton-pass || {
-        printf '\n%s\n' "Error: Failed to stop proton-pass process" >&2
+if pidof Proton\ Pass > /dev/null; then
+    pkill -9 -f Proton\ Pass || {
+        printf '\n%s\n' "Error: Failed to stop Proton Pass process" >&2
         exit 1
     }
     wasrunning=1
